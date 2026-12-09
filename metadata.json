@@ -1,0 +1,6 @@
+{
+  "name": "ZeroHome",
+  "description": "Launcher ultra ligero y personalizador offline para tablets y Android TV con temas, iconos, fuentes, fondos animados y accesos directos a sistema y desarrollador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
